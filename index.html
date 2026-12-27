@@ -1,0 +1,496 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Alder Coffee &amp; Bakehouse — Small-Batch Roastery &amp; Artisanal Pastries</title>
+  <meta name="description" content="Small-batch specialty coffee roasted weekly alongside 48-hour naturally leavened pastries. Visit our tasting room or order ahead." />
+  <meta property="og:title" content="Alder Coffee &amp; Bakehouse" />
+  <meta property="og:description" content="Small-batch specialty coffee &amp; sourdough bakehouse. Open daily from 7 AM." />
+  <meta property="og:type" content="website" />
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,600;0,700;1,600&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <a class="skip-link" href="#main-content">Skip to main content</a>
+
+  <!-- Top Utility Bar -->
+  <div class="top-bar">
+    <div class="container top-bar__inner">
+      <p>418 Cedar Lane, Riverfront District &bull; Open Daily 7:00 AM &ndash; 6:00 PM</p>
+      <span class="open-status" id="open-status" aria-live="polite">Checking hours&hellip;</span>
+    </div>
+  </div>
+
+  <!-- Navigation Header -->
+  <header class="site-header" id="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Alder Coffee &amp; Bakehouse Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 64 64" fill="none">
+            <rect width="64" height="64" rx="16" fill="#1F1915"/>
+            <path d="M18 46V28C18 20.268 24.268 14 32 14C39.732 14 46 20.268 46 28V46" stroke="#FAF7F2" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M26 46V30C26 26.686 28.686 24 32 24C35.314 24 38 26.686 38 30V46" stroke="#C8643B" stroke-width="3.5" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <strong>Alder</strong>
+          <small>Coffee &amp; Bakehouse</small>
+        </span>
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary navigation">
+        <a href="#story">Our Craft</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit &amp; Hours</a>
+        <a href="#catering">Catering</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="#catering" class="btn btn--outline">Book Catering</a>
+        <a href="#whatsapp" class="btn btn--primary" data-whatsapp-link>Order on WhatsApp</a>
+      </div>
+
+      <button
+        class="menu-toggle"
+        id="menu-toggle"
+        type="button"
+        aria-label="Open menu"
+        aria-expanded="false"
+        aria-controls="mobile-nav"
+      >
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-nav" id="mobile-nav" hidden>
+      <nav class="mobile-nav__links" aria-label="Mobile navigation">
+        <a href="#story">Our Craft</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Visit &amp; Hours</a>
+        <a href="#catering">Catering</a>
+      </nav>
+      <div class="mobile-nav__actions">
+        <a href="#catering" class="btn btn--outline btn--full">Book Catering</a>
+        <a href="#whatsapp" class="btn btn--primary btn--full" data-whatsapp-link>Order on WhatsApp</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- Hero Section -->
+    <section class="hero" id="top">
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <span class="eyebrow">Small-Batch Roastery &bull; Sourdough Bakery</span>
+          <h1 class="hero-title">
+            Slow mornings, <em>honest coffee</em>, and warm pastries from the oven.
+          </h1>
+          <p class="hero-subtitle">
+            We roast single-origin microlots every Tuesday and laminate naturally leavened dough over 48 hours&mdash;served in a calm, sunlit neighborhood space.
+          </p>
+          <div class="hero-cta">
+            <a href="#menu" class="btn btn--primary btn--lg">Explore Today&rsquo;s Menu</a>
+            <a href="#visit" class="btn btn--outline btn--lg">Directions &amp; Hours</a>
+          </div>
+
+          <dl class="hero-highlights">
+            <div>
+              <dt>100%</dt>
+              <dd>Direct-trade Arabica beans</dd>
+            </div>
+            <div>
+              <dt>48 hrs</dt>
+              <dd>Cold-fermented sourdough</dd>
+            </div>
+            <div>
+              <dt>7:00 AM</dt>
+              <dd>First bake out daily</dd>
+            </div>
+          </dl>
+        </div>
+
+        <div class="hero-media reveal">
+          <figure class="editorial-frame">
+            <img src="assets/hero-pour-over.svg" alt="Editorial illustration of a pour-over coffee carafe and ceramic espresso cup on a sunlit table" width="640" height="760" />
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- Story / Craft Pillars -->
+    <section class="section section--tinted" id="story">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Our Philosophy</span>
+          <h2>Crafted with patience, served without rush</h2>
+          <p>Every cup and loaf begins with traceable producers, seasonal ingredients, and simple techniques done well.</p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-index">01</span>
+            <h3>Traceable Microlots</h3>
+            <p>We partner directly with family farms across East Africa and Latin America, roasting light-to-medium to preserve bright, natural sweetness.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <span class="pillar-index">02</span>
+            <h3>Naturally Leavened</h3>
+            <p>Our croissants, cardamom buns, and country loaves use stone-milled regional flour, cultured butter, and wild starter&mdash;never commercial shortcuts.</p>
+          </article>
+          <article class="pillar-card reveal">
+            <span class="pillar-index">03</span>
+            <h3>Neighborhood Rhythm</h3>
+            <p>Pull up a chair by the window with a pour-over, grab a quick espresso at the bar, or preorder a pastry box for your team via WhatsApp.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Menu Section with Category Filtering -->
+    <section class="section" id="menu">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Seasonal Menu</span>
+          <h2>Roasted &amp; baked fresh every morning</h2>
+          <p>Filter by category to browse espresso drinks, seasonal specials, pastries, and whole beans to brew at home.</p>
+        </div>
+
+        <div class="menu-controls reveal">
+          <div class="filter-bar" role="tablist" aria-label="Menu categories">
+            <button class="filter-btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">All Items</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="coffee">Espresso &amp; Filter</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="seasonal">Seasonal Specials</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="pastry">Bakehouse</button>
+            <button class="filter-btn" type="button" role="tab" aria-selected="false" data-filter="beans">Whole Beans</button>
+          </div>
+          <p class="menu-count" id="menu-count" aria-live="polite">Showing 10 items</p>
+        </div>
+
+        <div class="menu-grid" id="menu-grid">
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__top">
+              <h3>Single-Origin Pour-Over</h3>
+              <span class="price">$5.50</span>
+            </div>
+            <p>Hand-brewed V60 rotating weekly. Currently pouring Washed Ethiopia Yirgacheffe with jasmine and peach notes.</p>
+            <div class="menu-tags">
+              <span class="tag">House Favorite</span>
+              <span class="tag tag--sage">Vegan</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__top">
+              <h3>Velvet Oat Cortado</h3>
+              <span class="price">$4.75</span>
+            </div>
+            <p>Double ristretto of our Riverfront House Blend balanced with equal parts micro-foamed barista oat milk.</p>
+            <div class="menu-tags">
+              <span class="tag tag--sage">Vegan</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="coffee">
+            <div class="menu-card__top">
+              <h3>Flat White</h3>
+              <span class="price">$5.00</span>
+            </div>
+            <p>Silky textured local organic milk poured over sweet, chocolate-forward espresso.</p>
+            <div class="menu-tags">
+              <span class="tag">Classic</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="seasonal">
+            <div class="menu-card__top">
+              <h3>Spiced Orange Blossom Latte</h3>
+              <span class="price">$6.00</span>
+            </div>
+            <p>House-made Valencia orange peel syrup, crushed cardamom, double espresso, and steamed milk over ice or hot.</p>
+            <div class="menu-tags">
+              <span class="tag">Limited Release</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="seasonal">
+            <div class="menu-card__top">
+              <h3>Ceremonial Matcha Tonic</h3>
+              <span class="price">$6.25</span>
+            </div>
+            <p>First-harvest Uji matcha whisked to order and layered over botanical tonic water with yuzu zest.</p>
+            <div class="menu-tags">
+              <span class="tag tag--sage">Vegan</span>
+              <span class="tag">Iced Only</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pastry">
+            <div class="menu-card__top">
+              <h3>Cultured Butter Croissant</h3>
+              <span class="price">$4.50</span>
+            </div>
+            <p>48-hour sourdough-leavened laminated dough baked to a crisp, honeycombed golden crust.</p>
+            <div class="menu-tags">
+              <span class="tag">House Favorite</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pastry">
+            <div class="menu-card__top">
+              <h3>Brown Butter Cardamom Knot</h3>
+              <span class="price">$5.00</span>
+            </div>
+            <p>Soft brioche twisted with freshly ground green cardamom, brown butter, and pearl sugar.</p>
+            <div class="menu-tags">
+              <span class="tag">Baked at 7 AM</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="pastry">
+            <div class="menu-card__top">
+              <h3>Almond &amp; Pear Galette</h3>
+              <span class="price">$5.75</span>
+            </div>
+            <p>Rustic buckwheat crust filled with toasted almond frangipane and roasted Bartlett pears.</p>
+            <div class="menu-tags">
+              <span class="tag tag--sage">Gluten-Friendly</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="beans">
+            <div class="menu-card__top">
+              <h3>Ethiopia Worka Sakaro (250g)</h3>
+              <span class="price">$19.00</span>
+            </div>
+            <p>Washed heirloom microlot. Tasting notes: white peach, bergamot tea, and cane sugar. Ideal for filter brewing.</p>
+            <div class="menu-tags">
+              <span class="tag">Light Roast</span>
+            </div>
+          </article>
+
+          <article class="menu-card reveal" data-category="beans">
+            <div class="menu-card__top">
+              <h3>Colombia Huila Honey (250g)</h3>
+              <span class="price">$18.00</span>
+            </div>
+            <p>Yellow honey process. Tasting notes: milk chocolate, roasted hazelnut, and caramel. Versatile for espresso or drip.</p>
+            <div class="menu-tags">
+              <span class="tag">Medium Roast</span>
+            </div>
+          </article>
+        </div>
+
+        <div class="menu-cta reveal">
+          <p>Ordering coffee and pastries for your studio or office? Skip the morning line.</p>
+          <a href="#whatsapp" class="btn btn--primary" data-whatsapp-link>Preorder via WhatsApp</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Editorial Gallery with Interactive Lightbox -->
+    <section class="section section--tinted" id="gallery">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Inside Alder</span>
+          <h2>A glimpse of the bar &amp; bakehouse</h2>
+          <p>Select any frame to open the full gallery view.</p>
+        </div>
+
+        <div class="gallery-grid">
+          <button
+            type="button"
+            class="gallery-card reveal"
+            data-lightbox-index="0"
+            data-src="assets/gallery-1.svg"
+            data-title="Velvet Oat Cortado"
+            data-caption="Dialed in every morning at 6:30 AM using our seasonal Riverfront Espresso blend."
+          >
+            <img src="assets/gallery-1.svg" alt="Editorial illustration of a velvet oat cortado with latte art" width="800" height="600" />
+            <span class="gallery-card__caption">
+              <strong>Velvet Oat Cortado</strong>
+              <small>Tap to expand</small>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card reveal"
+            data-lightbox-index="1"
+            data-src="assets/gallery-2.svg"
+            data-title="48-Hour Laminated Pastries"
+            data-caption="Small batches pulled warm from our stone deck oven every morning at 7 AM."
+          >
+            <img src="assets/gallery-2.svg" alt="Editorial illustration of a golden laminated sourdough croissant on a ceramic plate" width="800" height="600" />
+            <span class="gallery-card__caption">
+              <strong>48-Hour Laminated Pastries</strong>
+              <small>Tap to expand</small>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card reveal"
+            data-lightbox-index="2"
+            data-src="assets/gallery-3.svg"
+            data-title="Weekly Micro-Lot Roasts"
+            data-caption="Whole-bean bags roasted every Tuesday in 12 kg batches—free custom grinding on request."
+          >
+            <img src="assets/gallery-3.svg" alt="Editorial illustration of two small-batch roasted coffee bean bags" width="800" height="600" />
+            <span class="gallery-card__caption">
+              <strong>Weekly Micro-Lot Roasts</strong>
+              <small>Tap to expand</small>
+            </span>
+          </button>
+
+          <button
+            type="button"
+            class="gallery-card reveal"
+            data-lightbox-index="3"
+            data-src="assets/gallery-4.svg"
+            data-title="Sunlit Tasting Room"
+            data-caption="Arched south-facing windows, warm oak counters, and quiet tables for slow mornings."
+          >
+            <img src="assets/gallery-4.svg" alt="Editorial illustration of the sunlit coffee bar interior with arched windows and oak counter" width="800" height="600" />
+            <span class="gallery-card__caption">
+              <strong>Sunlit Tasting Room</strong>
+              <small>Tap to expand</small>
+            </span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Visit & Hours + Catering Form -->
+    <section class="section" id="visit">
+      <div class="container visit-grid">
+        <div class="visit-info reveal">
+          <span class="eyebrow">Visit Us</span>
+          <h2>Find us on Cedar Lane</h2>
+          <p>Drop in for morning coffee, pick up whole beans, or sit by the window with a book. Dogs are always welcome on the patio.</p>
+
+          <dl class="info-list">
+            <div>
+              <dt>Address</dt>
+              <dd>418 Cedar Lane, Riverfront District</dd>
+            </div>
+            <div>
+              <dt>Hours</dt>
+              <dd>Mon &ndash; Fri: 7:00 AM &ndash; 6:00 PM<br />Sat &ndash; Sun: 8:00 AM &ndash; 6:00 PM</dd>
+            </div>
+            <div>
+              <dt>Direct Line</dt>
+              <dd>+1 (555) 234-8910 &bull; hello@alderroastery.example</dd>
+            </div>
+          </dl>
+
+          <div class="visit-actions">
+            <a href="#whatsapp" class="btn btn--primary" data-whatsapp-link>Message on WhatsApp</a>
+            <a href="#menu" class="btn btn--outline">Review Menu</a>
+          </div>
+        </div>
+
+        <!-- Serverless Catering / Group Preorder Form -->
+        <div class="catering-card reveal" id="catering">
+          <span class="eyebrow">Events &amp; Pastry Boxes</span>
+          <h3>Request catering or a group preorder</h3>
+          <p class="catering-sub">Ideal for studio meetings, weekend brunches, and private gatherings of 10 to 80 guests.</p>
+
+          <!-- Ready for Formspree: add action="https://formspree.io/f/YOUR_ID" method="POST" -->
+          <form class="catering-form" id="catering-form" novalidate>
+            <div class="form-row">
+              <div class="form-field">
+                <label for="guest-name">Your Name</label>
+                <input type="text" id="guest-name" name="name" placeholder="Claire Bennett" required autocomplete="name" />
+                <span class="field-error" id="err-guest-name" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-email">Email Address</label>
+                <input type="email" id="guest-email" name="email" placeholder="claire@studio.com" required autocomplete="email" />
+                <span class="field-error" id="err-guest-email" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-row">
+              <div class="form-field">
+                <label for="event-date">Preferred Date</label>
+                <input type="date" id="event-date" name="date" required />
+                <span class="field-error" id="err-event-date" role="alert"></span>
+              </div>
+
+              <div class="form-field">
+                <label for="guest-count">Estimated Guests</label>
+                <select id="guest-count" name="guests" required>
+                  <option value="">Select group size</option>
+                  <option value="10-20">10 &ndash; 20 guests</option>
+                  <option value="21-40">21 &ndash; 40 guests</option>
+                  <option value="41-80">41 &ndash; 80 guests</option>
+                </select>
+                <span class="field-error" id="err-guest-count" role="alert"></span>
+              </div>
+            </div>
+
+            <div class="form-field">
+              <label for="event-notes">What would you like to include?</label>
+              <textarea id="event-notes" name="notes" rows="3" placeholder="e.g., 2 batch-brew coffee carafes, 24 assorted croissants and cardamom knots"></textarea>
+            </div>
+
+            <button type="submit" class="btn btn--primary btn--full btn--lg">Send Inquiry</button>
+            <p class="form-feedback" id="catering-feedback" role="status" aria-live="polite"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden>
+    <div class="lightbox__backdrop" data-lightbox-close></div>
+    <div class="lightbox__dialog">
+      <button type="button" class="lightbox__close" id="lightbox-close" aria-label="Close gallery">&times;</button>
+      <div class="lightbox__stage">
+        <button type="button" class="lightbox__nav lightbox__nav--prev" id="lightbox-prev" aria-label="Previous image">&lsaquo;</button>
+        <img id="lightbox-img" src="" alt="" />
+        <button type="button" class="lightbox__nav lightbox__nav--next" id="lightbox-next" aria-label="Next image">&rsaquo;</button>
+      </div>
+      <div class="lightbox__meta">
+        <div>
+          <h3 id="lightbox-title"></h3>
+          <p id="lightbox-caption"></p>
+        </div>
+        <span class="lightbox__counter" id="lightbox-counter">1 / 4</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong>Alder Coffee &amp; Bakehouse</strong>
+        <p>Small-batch coffee roastery &amp; sourdough bakehouse. Crafted daily on Cedar Lane.</p>
+      </div>
+      <div class="footer-links">
+        <a href="#story">Our Craft</a>
+        <a href="#menu">Menu</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#visit">Hours</a>
+        <a href="#whatsapp" data-whatsapp-link>WhatsApp</a>
+      </div>
+    </div>
+    <div class="container footer-bottom">
+      <p>&copy; <span id="year">2026</span> Alder Coffee &amp; Bakehouse. All rights reserved.</p>
+      <p>Pure HTML5, CSS3 &amp; Vanilla JavaScript</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

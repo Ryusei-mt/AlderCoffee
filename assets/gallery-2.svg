@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#F2E9DC"/>
+  <rect x="44" y="44" width="712" height="512" rx="18" fill="#FAF7F2" stroke="#1F1915" stroke-opacity="0.1" stroke-width="2"/>
+  <ellipse cx="400" cy="316" rx="224" ry="158" fill="#EFE7DA" stroke="#1F1915" stroke-opacity="0.18" stroke-width="2"/>
+  <ellipse cx="400" cy="316" rx="186" ry="126" fill="#FAF7F2" stroke="#1F1915" stroke-opacity="0.1" stroke-width="1.5"/>
+  <g transform="translate(400 312)">
+    <path d="M-136 28C-126 -38 -64 -76 0 -76C64 -76 126 -38 136 28C116 44 86 42 66 26C48 38 24 44 0 44C-24 44 -48 38 -66 26C-86 42 -116 44 -136 28Z" fill="#D48844" stroke="#4D2912" stroke-width="3.2" stroke-linejoin="round"/>
+    <path d="M-54 -66C-44 -18 -44 12 -52 32" stroke="#4D2912" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M54 -66C44 -18 44 12 52 32" stroke="#4D2912" stroke-width="2.8" stroke-linecap="round"/>
+    <path d="M-94 -40C-84 -6 -82 14 -88 30" stroke="#4D2912" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M94 -40C84 -6 82 14 88 30" stroke="#4D2912" stroke-width="2.4" stroke-linecap="round"/>
+    <path d="M-24 -52C-8 -60 8 -60 24 -52" stroke="#F6C88B" stroke-width="5" stroke-linecap="round" opacity="0.8"/>
+    <path d="M-66 -26C-58 -36 -46 -42 -36 -44" stroke="#F6C88B" stroke-width="4" stroke-linecap="round" opacity="0.7"/>
+  </g>
+  <circle cx="246" cy="404" r="4" fill="#C47735"/>
+  <circle cx="264" cy="414" r="2.5" fill="#C47735"/>
+  <circle cx="536" cy="396" r="3.5" fill="#C47735"/>
+  <text x="72" y="528" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#1F1915" opacity="0.65">02 — 48-HOUR LAMINATED PASTRIES</text>
+</svg>

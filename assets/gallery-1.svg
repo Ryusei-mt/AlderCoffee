@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#ECE2D3"/>
+  <circle cx="400" cy="300" r="196" fill="#FAF7F2" stroke="#1F1915" stroke-opacity="0.14" stroke-width="2"/>
+  <circle cx="400" cy="300" r="154" fill="#F5EFE6" stroke="#1F1915" stroke-width="3"/>
+  <path d="M554 276H590C606 276 618 288 618 300C618 312 606 324 590 324H554" stroke="#1F1915" stroke-width="14" stroke-linecap="round"/>
+  <path d="M554 276H590C606 276 618 288 618 300C618 312 606 324 590 324H554" stroke="#FAF7F2" stroke-width="8" stroke-linecap="round"/>
+  <circle cx="400" cy="300" r="134" fill="#8B4D2E"/>
+  <circle cx="400" cy="300" r="126" fill="#A66341"/>
+  <g fill="#FAF4EA">
+    <path d="M400 218C418 238 418 262 400 278C382 262 382 238 400 218Z"/>
+    <path d="M400 282C438 256 468 278 446 312C428 336 408 320 400 302C392 320 372 336 354 312C332 278 362 256 400 282Z"/>
+    <path d="M400 318C434 304 456 330 434 356C418 374 405 360 400 346C395 360 382 374 366 356C344 330 366 304 400 318Z"/>
+    <path d="M400 356C418 352 426 372 400 392C374 372 382 352 400 356Z"/>
+  </g>
+  <path d="M400 228V394" stroke="#A66341" stroke-width="4" stroke-linecap="round"/>
+  <text x="56" y="544" font-family="Georgia, serif" font-size="22" letter-spacing="3" fill="#1F1915" opacity="0.65">01 — VELVET OAT CORTADO</text>
+</svg>
